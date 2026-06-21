@@ -120,7 +120,7 @@ const authOptions: NextAuthOptions = {
     signIn: '/signin',
     error: '/signin'
   },
-  secret: process.env.NEXT_AUTH_SECRET
+  secret: process.env.NEXTAUTH_SECRET
 }
 
 export default authOptions
